@@ -8,8 +8,8 @@ application:
     - /=http://better-go-playground:8000/
 services:
   better-go-playground:
-    # upstream: x1unix/go-playground:3.0.0
-    image: registry.lazycat.cloud/czyt/x1unix/go-playground:87842d0f4dc0f108
+    # upstream: x1unix/go-playground:3.1.0
+    image: registry.lazycat.cloud/czyt/x1unix/go-playground:0b9ca0bd5346cae3
     environment:
       - APP_DEBUG={{.U.enable_app_debug}}
       - SERVER_ANNOUNCEMENT={{.U.app_announcement}}
